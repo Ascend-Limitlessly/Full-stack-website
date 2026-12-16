@@ -1,0 +1,13 @@
+{
+  "name": "Ascend Limitlessly",
+  "short_name": "Ascend",
+  "description": "Websites, mobile apps, AI automation and digital marketing from Chennai, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#19B68A",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
